@@ -1,0 +1,11 @@
+{
+ "name": "محمصة تجريبية",
+ "what": "عميل مثال عشان تشوف المكتب شغال إزاي. امسح فولدر clients/demo لما تضيف شركتك",
+ "color": "#5b3a24",
+ "ink": "#ffffff",
+ "mark": "م",
+ "links": [],
+ "team": ["social", "writer", "designer", "editor", "research"],
+ "pace": "مثال: 3 بوستات في الأسبوع",
+ "items": [{"t": "صور المنتجات", "s": "needs", "note": "مثال: 3 صور للعبوات"}]
+}
