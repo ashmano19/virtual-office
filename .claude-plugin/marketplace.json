@@ -1,0 +1,14 @@
+{
+  "name": "virtual-office",
+  "owner": { "name": "ashmano19", "url": "https://github.com/ashmano19" },
+  "description": "A 3D virtual office with 12 AI employees, run by Claude",
+  "plugins": [
+    {
+      "name": "virtual-office",
+      "source": "./",
+      "strict": false,
+      "description": "Sets up and runs a 3D virtual office with 12 AI employees on your computer. Arabic interface.",
+      "skills": ["./virtual-office"]
+    }
+  ]
+}

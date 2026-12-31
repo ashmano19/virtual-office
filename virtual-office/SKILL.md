@@ -23,9 +23,17 @@ python scripts/setup.py --dir "<folder>" --company "..." --boss "..." --color "#
 
 `names.json` is `{"designer": "Name", ...}`; ids are in `references/files.md`. Use a file rather than inline JSON because quoting differs between shells. Add `--boss-woman` if the manager is a woman, and `--demo` for a sample client so the boards are not empty.
 4. Start it by opening the `launcher` path that setup prints (or `python office.py` in the folder, in the background), then open the printed `url` and look: the building appears, the sign has the right name, no console errors.
-5. Tell the user in two or three lines: how to open it next time (double-click the launcher), that the bottom bar has the employees, and what to say to you: «نفّذ أوامر المكتب».
+5. Tell the user in a few lines: that the office updates itself from GitHub when you work in it (and can be turned off), how to open it next time (double-click the launcher), that the bottom bar has the employees, and what to say to you: «نفّذ أوامر المكتب».
 
 Run setup again on the same folder to change a name, colour or logo, or to update the app. It keeps their data.
+
+## Keep the office up to date
+
+Before you open or work in an existing office, run `python update.py` in its folder. It asks GitHub at most once a day whether there is a newer official release, checks the downloaded file, and replaces only the app code. If it reports `updated: true`, stop the running `office.py` of that office, open the launcher again, and tell the user in one line what is new (`notes`). If it could not check, carry on: the office still works.
+
+- The user said "update the office": `python update.py --force`.
+- No `update.py` in the folder (offices made with 1.0): run this skill's `scripts/setup.py --dir "<folder>"` once.
+- The user does not want automatic updates: set `"auto_update": false` in `office.json`.
 
 ## Work in an existing office
 

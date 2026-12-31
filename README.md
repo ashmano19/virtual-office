@@ -25,7 +25,26 @@
 3. افتح محادثة جديدة واكتب: **اعملي مكتب افتراضي**.
 4. هيسألك عن اسم الشركة والمدير والموظفين واللون واللوجو. تقدر تتخطى أي سؤال.
 
-بعدها تفتح المكتب من ملف `Open Office` في فولدر المكتب، وتقول لـClaude **نفّذ أوامر المكتب** لما تبعت طلبات من جوّاه.
+### تركيب بيتحدّث لوحده (Claude Code)
+
+اكتب السطرين دول في محادثة Claude Code:
+
+```
+/plugin marketplace add ashmano19/virtual-office
+/plugin install virtual-office@virtual-office
+```
+
+بعدها افتح `/plugin`، ومن **Marketplaces** اختار `virtual-office` وشغّل التحديث التلقائي.
+
+## التحديثات
+
+المكتب بيتحدّث لوحده: لما Claude يشتغل فيه بيسأل GitHub مرة في اليوم بالكتير، ولو فيه إصدار جديد بينزّله ويركّبه. شركاتك وموظفينك وتقاريرك بتفضل زي ما هي. لو مش عايز كده، اكتب `"auto_update": false` في `office.json`.
+
+لو عندك إصدار 1.0: حمّل الملف الجديد مرة واحدة، وقول لـClaude **حدّث المكتب** على نفس الفولدر.
+
+## الفتح
+
+بتفتح المكتب من ملف `Open Office` في فولدر المكتب، وتقول لـClaude **نفّذ أوامر المكتب** لما تبعت طلبات من جوّاه.
 
 ## اعرف قبل ما تبدأ
 
@@ -44,4 +63,4 @@
 
 ---
 
-**English:** a local 3D office with 12 AI employees, run by Claude. Give orders by text or voice, approve work, see who is busy. Needs Claude on your computer, Python 3.8+ and Chrome or Edge. Tested on Windows only; the interface is in Egyptian Arabic. [Download the skill](../../releases/latest/download/virtual-office.skill), add it in Claude's Skills settings, then say "set up a virtual office".
+**English:** a local 3D office with 12 AI employees, run by Claude. Give orders by text or voice, approve work, see who is busy. Needs Claude on your computer, Python 3.8+ and Chrome or Edge. Tested on Windows only; the interface is in Egyptian Arabic. [Download the skill](../../releases/latest/download/virtual-office.skill), add it in Claude's Skills settings, then say "set up a virtual office". In Claude Code: `/plugin marketplace add ashmano19/virtual-office`, then `/plugin install virtual-office@virtual-office`. Offices check GitHub for a new release at most once a day while Claude works in them; set `"auto_update": false` in `office.json` to turn that off.

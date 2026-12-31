@@ -17,7 +17,7 @@ All JSON is UTF-8. `<client>` and `<key>` use only English letters, digits, `-` 
 
 ## office.json (settings; setup.py writes it)
 
-`company`, `boss`, `boss_woman`, `color`, `logo` (file inside `brand/`), `port`, `staff` {id: name}, `women` [ids].
+`company`, `boss`, `boss_woman`, `color`, `logo` (file inside `brand/`), `port`, `staff` {id: name}, `women` [ids], `auto_update` (`false` turns off updates from GitHub).
 
 ## clients/<client>/company.json
 
